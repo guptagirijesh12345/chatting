@@ -1,0 +1,18 @@
+Dono servers abhi live chal rahe hain — aap apna browser open karke direct use kar sakte hain:
+
+Frontend Website URL: http://localhost:5173/
+Admin Panel URL: http://localhost:5173/admin
+Backend API URL: http://localhost:5000 (connected to MongoDB 127.0.0.1/chatting_app)
+
+(Note: Both servers were started outside the sandbox so your browser can reach localhost:5173 and localhost:5000 directly.)
+
+Quick Login Credentials (ya 1-Click buttons on Login page)
+Boy Demo (Girls list & chat): rahul@demo.com / demo123
+Girl Demo (Boys list & chat): ananya@demo.com / demo123
+Admin Panel: admin@velvetchat.com / admin123
+
+https://vercel.com/girijesh2
+
+live url => https://instant-crimson-i4lwrcd.tmp.now/auth
+
+
